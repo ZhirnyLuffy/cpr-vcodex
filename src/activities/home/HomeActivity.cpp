@@ -42,6 +42,7 @@
 #include "activities/apps/ReadingProfileActivity.h"
 #include "activities/apps/ReadingStatsActivity.h"
 #include "activities/apps/ScreenCleanActivity.h"
+#include "activities/apps/SudokuActivity.h"
 #include "activities/apps/SleepAppActivity.h"
 #include "activities/apps/SyncDayActivity.h"
 #include "activities/plugins/PluginCatalogActivity.h"  // anyPluginInstalled()
@@ -1516,6 +1517,10 @@ void HomeActivity::activateSelection() {
         break;
       case ShortcutId::Plugins:
         onPluginsOpen();
+        break;
+      case ShortcutId::Sudoku:
+        startActivityForResult(std::make_unique<SudokuActivity>(renderer, mappedInput),
+                               [this](const ActivityResult&) { requestFreshHomeRender(true); });
         break;
     }
   }
