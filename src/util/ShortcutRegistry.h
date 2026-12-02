@@ -29,6 +29,7 @@ enum class ShortcutId {
   OpdsBrowser,
   Library,
   Plugins,
+  Sudoku,
 };
 
 struct ShortcutDefinition {
@@ -41,8 +42,8 @@ struct ShortcutDefinition {
   uint8_t CrossPointSettings::* visiblePtr;
 };
 
-inline const std::array<ShortcutDefinition, 19>& getShortcutDefinitions() {
-  static const std::array<ShortcutDefinition, 19> definitions = {
+inline const std::array<ShortcutDefinition, 20>& getShortcutDefinitions() {
+  static const std::array<ShortcutDefinition, 20> definitions = {
       ShortcutDefinition{ShortcutId::BrowseFiles, StrId::STR_BROWSE_FILES, StrId::STR_NONE_OPT, UIIcon::Folder,
                          &CrossPointSettings::browseFilesShortcut, &CrossPointSettings::browseFilesShortcutOrder,
                          &CrossPointSettings::browseFilesShortcutVisible},
@@ -107,6 +108,9 @@ inline const std::array<ShortcutDefinition, 19>& getShortcutDefinitions() {
       ShortcutDefinition{ShortcutId::Plugins, StrId::STR_PLUGINS, StrId::STR_NONE_OPT, UIIcon::Plugins,
                          &CrossPointSettings::pluginsShortcut, &CrossPointSettings::pluginsShortcutOrder,
                          &CrossPointSettings::pluginsShortcutVisible},
+      ShortcutDefinition{ShortcutId::Sudoku, StrId::STR_SUDOKU, StrId::STR_SUDOKU_APP_DESC, UIIcon::Trophy,
+                         &CrossPointSettings::sudokuShortcut, &CrossPointSettings::sudokuShortcutOrder,
+                         &CrossPointSettings::sudokuShortcutVisible},
   };
 
   return definitions;
