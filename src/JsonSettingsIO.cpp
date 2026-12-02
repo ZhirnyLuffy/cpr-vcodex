@@ -850,8 +850,11 @@ bool loadSettingsDirect(CrossPointSettings& s, const JsonDocument& doc, bool* ne
   loadEnum("libraryShortcutOrder", s.libraryShortcutOrder, shortcutOrderCount);
   loadEnum("pluginsShortcut", s.pluginsShortcut, shortcutLocationCount);
   loadEnum("pluginsShortcutOrder", s.pluginsShortcutOrder, shortcutOrderCount);
+  loadEnum("sudokuShortcut", s.sudokuShortcut, shortcutLocationCount);
+  loadEnum("sudokuShortcutOrder", s.sudokuShortcutOrder, shortcutOrderCount);
   loadEnum("libraryShortcutVisible", s.libraryShortcutVisible, 2);
   loadEnum("pluginsShortcutVisible", s.pluginsShortcutVisible, 2);
+  loadEnum("sudokuShortcutVisible", s.sudokuShortcutVisible, 2);
 
   s.browseFilesShortcutVisible = clamp(doc["browseFilesShortcutVisible"] | s.browseFilesShortcutVisible,
                                        static_cast<uint8_t>(2), s.browseFilesShortcutVisible);
@@ -1228,6 +1231,9 @@ bool JsonSettingsIO::saveSettings(const CrossPointSettings& s, const char* path)
   doc["pluginsShortcut"] = s.pluginsShortcut;
   doc["pluginsShortcutOrder"] = s.pluginsShortcutOrder;
   doc["pluginsShortcutVisible"] = s.pluginsShortcutVisible;
+  doc["sudokuShortcut"] = s.sudokuShortcut;
+  doc["sudokuShortcutOrder"] = s.sudokuShortcutOrder;
+  doc["sudokuShortcutVisible"] = s.sudokuShortcutVisible;
   doc["browseFilesShortcutVisible"] = s.browseFilesShortcutVisible;
   doc["syncDayShortcutVisible"] = s.syncDayShortcutVisible;
   doc["settingsShortcutVisible"] = s.settingsShortcutVisible;

@@ -550,6 +550,8 @@ class CrossPointSettings {
   uint8_t libraryShortcutOrder = 20;
   uint8_t pluginsShortcut = SHORTCUT_APPS;
   uint8_t pluginsShortcutOrder = 21;
+  uint8_t sudokuShortcut = SHORTCUT_APPS;
+  uint8_t sudokuShortcutOrder = 22;
   uint8_t browseFilesShortcutVisible = 1;
   // Legacy Stats shortcut visibility retained for settings.json migration to readingStatsShortcut.
   uint8_t statsShortcutVisible = 1;
@@ -572,6 +574,7 @@ class CrossPointSettings {
   uint8_t opdsBrowserShortcutVisible = 1;
   uint8_t libraryShortcutVisible = 1;
   uint8_t pluginsShortcutVisible = 1;
+  uint8_t sudokuShortcutVisible = 1;
   // Sunlight fading compensation
   uint8_t fadingFix = 0;
   // Power button return from footnotes (1 = enabled, 0 = disabled)
