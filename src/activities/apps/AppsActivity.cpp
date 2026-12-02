@@ -19,6 +19,7 @@
 #include "ReadingStatsActivity.h"
 #include "ScreenCleanActivity.h"
 #include "SleepAppActivity.h"
+#include "SudokuActivity.h"
 #include "SyncDayActivity.h"
 #include "activities/browser/OpdsBookBrowserActivity.h"
 #include "activities/home/FileBrowserActivity.h"
@@ -225,6 +226,9 @@ void AppsActivity::openApp(const int index) {
       break;
     case ShortcutId::Plugins:
       activity = std::make_unique<PluginCatalogActivity>(renderer, mappedInput, OPDS_STORE.hasServers());
+      break;
+    case ShortcutId::Sudoku:
+      activity = std::make_unique<SudokuActivity>(renderer, mappedInput);
       break;
   }
 
