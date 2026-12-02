@@ -517,6 +517,8 @@ constexpr WebSettingDef WEB_SETTINGS[] = {
              StrId::STR_SHORTCUTS_SECTION),
     WEB_ENUM(StrId::STR_PLUGINS, pluginsShortcut, OPT_SHORTCUT_LOCATION, "pluginsShortcut",
              StrId::STR_SHORTCUTS_SECTION),
+    WEB_ENUM(StrId::STR_SUDOKU, sudokuShortcut, OPT_SHORTCUT_LOCATION, "sudokuShortcut",
+             StrId::STR_SHORTCUTS_SECTION),
 
     WEB_DYNAMIC_STRING(StrId::STR_KOREADER_USERNAME, WebDynamicSetting::KoUsername, "koUsername",
                        StrId::STR_KOREADER_SYNC),
